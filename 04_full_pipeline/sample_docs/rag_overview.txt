@@ -1,0 +1,17 @@
+Retrieval-Augmented Generation (RAG)
+
+RAG is an AI framework that enhances large language models by connecting them to external knowledge sources. Developed initially by researchers at Facebook AI Research (FAIR), RAG addresses the fundamental limitation of LLMs: their knowledge is frozen at training time.
+
+In a RAG system, when a user asks a question, the system first searches a knowledge base to find relevant information. This retrieved information is then provided as context to the language model, which uses it to generate an accurate, grounded response.
+
+The retrieval component typically uses dense vector representations (embeddings) to find semantically similar documents. Documents are pre-processed by splitting them into chunks, converting each chunk into an embedding vector, and storing these vectors in a specialized database for efficient similarity search.
+
+Key benefits of RAG include:
+- Reduced hallucination: By grounding responses in retrieved evidence
+- Up-to-date information: The knowledge base can be updated without retraining the model
+- Source attribution: Answers can be traced back to specific documents
+- Domain adaptation: Works with any specialized knowledge base
+
+Common challenges in RAG systems include choosing the right chunk size, selecting appropriate embedding models, handling multi-hop reasoning questions, and managing the trade-off between retrieval precision and recall.
+
+Advanced RAG techniques include hybrid search (combining keyword and semantic search), re-ranking retrieved results, query transformation, and iterative retrieval where the system refines its search based on initial results.
